@@ -9,6 +9,83 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://excellence.tr/#organization",
+          "name": "Excellence Bedding",
+          "url": "https://excellence.tr",
+          "logo": "https://excellence.tr/logo.svg",
+          "email": "info@excellence.tr",
+          "slogan": "catch the comfort",
+          "description": "30 yıllık tecrübeyle yatak ve bahçe mobilyası üretimi. Ozone Therapy, BodyBalance, Panthenol, Lavender ve daha fazlası.",
+          "areaServed": "TR",
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+90-542-503-12-04",
+              "contactType": "sales",
+              "areaServed": "TR",
+              "availableLanguage": ["tr", "en"]
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+90-352-322-25-22",
+              "contactType": "sales",
+              "areaServed": "TR",
+              "availableLanguage": ["tr", "en"]
+            }
+          ]
+        },
+        {
+          "@type": "Store",
+          "@id": "https://excellence.tr/#istanbul",
+          "name": "Excellence Bedding — İstanbul",
+          "url": "https://excellence.tr",
+          "parentOrganization": { "@id": "https://excellence.tr/#organization" },
+          "image": "https://excellence.tr/og.jpg",
+          "telephone": "+90-542-503-12-04",
+          "email": "info@excellence.tr",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Adnan Kahveci Mah. Avrupa Caddesi No:22",
+            "addressLocality": "Beylikdüzü",
+            "addressRegion": "İstanbul",
+            "addressCountry": "TR"
+          },
+          "geo": { "@type": "GeoCoordinates", "latitude": 41.0045, "longitude": 28.6547 },
+          "openingHoursSpecification": [{
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+            "opens": "09:00",
+            "closes": "18:00"
+          }]
+        },
+        {
+          "@type": "Store",
+          "@id": "https://excellence.tr/#kayseri",
+          "name": "Excellence Bedding — Kayseri",
+          "url": "https://excellence.tr",
+          "parentOrganization": { "@id": "https://excellence.tr/#organization" },
+          "telephone": "+90-352-322-25-22",
+          "email": "info@excellence.tr",
+          "priceRange": "$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Organize San. Böl. 20. Cd No:58",
+            "addressLocality": "Hacılar",
+            "addressRegion": "Kayseri",
+            "addressCountry": "TR"
+          },
+          "geo": { "@type": "GeoCoordinates", "latitude": 38.7489, "longitude": 35.4739 }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
